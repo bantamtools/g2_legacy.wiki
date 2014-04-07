@@ -14,6 +14,7 @@
 * in g2/TinyG directory, run arm-none-eabi-gdb (we run it here so it picks up the .gdbinit in that directory); gdb should mention that it connected to JLinkGDBServer.  If not, figure out why JLinkGDBServer quit.
 
 To load a new file: load bin/g2v9f/foo.elf, monitor reset (reset the power), continue (unpause the processor)
+
 To load symbols: symbol-file bin/g2v9f/foo.elf
 Breakpoints and looking at memory and single stepping are just like normal GDB.  It's all in C++ so it's kind of a pain.
 
