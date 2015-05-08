@@ -2,6 +2,8 @@
 * https://launchpad.net/gcc-arm-embedded has the arm gcc we need.  Download the OSX tarball and put it in your path.
 * http://www.davesblog.com/blog/2012/03/29/using-a-segger-jlink-with-os-x/ has instructions for grabbing JLinkGDBServer.  Download & install.
 
+* Estee: sudo port install arm-none-eabi-gcc
+
 # Building
 * git clone https://github.com/omco/g2/ && git checkout omc _(or ask tom which branch)_
 * Open XCode, update settings.h to point to settings_othermill.h, and build.
