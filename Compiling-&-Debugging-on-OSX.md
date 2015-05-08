@@ -5,6 +5,9 @@
 * Estee: this is the wrong toolchain:
 >sudo port install arm-none-eabi-gcc
 
+* To install toolchain, from inside g2/Tools:
+> make
+
 
 # Building
 * git clone https://github.com/omco/g2/ && git checkout omc _(or ask tom which branch)_
